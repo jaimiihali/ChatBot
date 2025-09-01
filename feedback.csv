@@ -1,0 +1,12 @@
+timestamp,question,matched_q,score,helpful
+2025-08-27T20:45:15.058400,reset password,How do I reset my password?,0.14285714285714285,True
+2025-08-29T12:25:58.999441,rest password,What are your working hours?,0,False
+2025-08-29T12:33:14.038325,hi,What are your working hours?,0,True
+2025-08-29T12:33:37.066251,How to reset my password,How do I reset my password?,0.375,True
+2025-08-29T12:38:23.678838,how to reset my password,How can I reset my password?,0.375,True
+2025-08-29T12:40:58.929398,How do I track my order?,How do I track my order?,1,True
+2025-08-30T11:37:41.547707,forgot password,How can I reset my password?,0,True
+2025-08-30T11:41:59.720194,Forgot my password,Can I cancel my order?,0.14285714285714285,False
+2025-08-30T11:42:52.747940,How can I reset my password?,How can I reset my password?,1,True
+2025-08-30T11:43:08.961894,Track my order,How do I track my order?,0.2857142857142857,True
+2025-08-30T11:43:29.267272,Can i cancel my order?,Can I cancel my order?,1,True
